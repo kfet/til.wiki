@@ -1,6 +1,6 @@
 ## Python TIL records
 
-See [kfet's TIL](kfet's-TIL)
+See [kfet's TIL](../kfet's-TIL)
 
 ## Data Classes
 
